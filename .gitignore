@@ -1,0 +1,10 @@
+/data
+/models
+*.wav
+*.zip
+*.pt
+*.pth
+*.npy
+__pycache__/
+.DS_Store
+.ipynb_checkpoints
